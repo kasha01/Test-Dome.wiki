@@ -9,7 +9,9 @@ We create a Node object, each Node would have 3 child nodes (Left node, Right no
 below is a diagram demonstrating the Algorithm:
 
 -Say we have a distance of 3 inches:
-J=Jump (2 steps); S=Step (single step); R=remaining steps
+**J=Jump (2 steps)**
+**S=Step (single step)**
+**R=remaining steps**
 
                                                3
                                               / \
