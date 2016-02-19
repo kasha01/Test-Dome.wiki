@@ -1,4 +1,4 @@
-Welcome to the TheBigSpatula wiki!
+Frog Leap-Wiki
 
 The idea is to create a Binary Tree, since Froggie can either make one Step or Jump (which equals to two steps), so each Parent Node would have two child nodes with value of Jump/Step (Left Child Node would be the Jump, Right Child Node would be the Step)...In case there is only one remain step for froggie to walk, we add that value in a single child Node called center node (CNode).
 
